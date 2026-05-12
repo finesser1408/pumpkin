@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev",
-    "build": "vite build && (if (Test-Path dist/client/wrangler.json) { Remove-Item dist/client/wrangler.json })",
+    "build": "vite build && rm -f dist/client/wrangler.json",
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",
